@@ -1,0 +1,1 @@
+import{l as e}from"./index-s_A5r9kM.js";const a=()=>e({url:"/xianyu/config/system",method:"GET"}),o=t=>e({url:"/xianyu/config/system",method:"PUT",data:t}),r=t=>e({url:`/xianyu/items/${t}`,method:"GET"}),m=(t,n)=>e({url:"/xianyu/item-chat-configs/create-from-item",method:"POST",data:{config_id:t,item_id:n}});export{a,m as c,r as g,o as u};

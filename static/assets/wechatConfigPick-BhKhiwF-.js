@@ -1,0 +1,1 @@
+function o(n){return n.connection_status==="connected"||n.connection_status==="connecting"}function c(n){if(!n.length)return;const t=n.filter(o),e=t.length>0?t:n;return e.find(i=>i.status==="active")||e[0]}function u(n){return c(n)?.id??0}export{u as a,c as p};

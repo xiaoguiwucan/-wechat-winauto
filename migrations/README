@@ -1,0 +1,58 @@
+数据库迁移说明
+
+这个目录包含了Alembic数据库迁移脚本。
+
+## 常用命令
+
+### 初始化迁移环境（已完成）
+```bash
+alembic init migrations
+```
+
+### 生成新的迁移文件
+```bash
+alembic revision --autogenerate -m "描述信息"
+```
+
+### 执行迁移
+```bash
+# 升级到最新版本
+alembic upgrade head
+
+# 升级到指定版本
+alembic upgrade revision_id
+
+# 降级到指定版本
+alembic downgrade revision_id
+
+# 降级一个版本
+alembic downgrade -1
+```
+
+### 查看迁移历史
+```bash
+# 查看当前版本
+alembic current
+
+# 查看迁移历史
+alembic history
+
+# 查看详细历史
+alembic history --verbose
+```
+
+### 重置数据库
+如果需要完全重置数据库，可以：
+1. 删除数据库文件
+2. 重新运行初始化脚本
+
+```bash
+python database/init_db.py reset
+```
+
+## 注意事项
+
+1. 在生产环境中使用迁移前，请先在测试环境中验证
+2. 重要数据务必在迁移前备份
+3. 迁移脚本会自动生成，但建议人工检查确认
+4. SQLite的某些操作可能需要手动调整迁移脚本
