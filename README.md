@@ -131,7 +131,9 @@
 
 ## 🚀 快速开始
 
-### 方式一：直接运行（推荐）
+### 方式一：下载Release（推荐）
+
+👉 **[下载 v1.0.0 免激活版](https://github.com/xiaoguiwucan/-wechat-winauto/releases/latest)**
 
 下载 `release/` 目录，右键 `启动.ps1` → 使用PowerShell运行，自动完成授权并启动。
 
